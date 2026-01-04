@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mozge\\source\\repos\\GoruntuIsleme\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{401585EB-0DBA-4440-9155-E7A8B479FAD6}|GoruntuIsleme\\GoruntuIsleme.csproj|c:\\users\\mozge\\source\\repos\\goruntuisleme\\goruntuisleme\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{401585EB-0DBA-4440-9155-E7A8B479FAD6}|GoruntuIsleme\\GoruntuIsleme.csproj|solutionrelative:goruntuisleme\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{401585EB-0DBA-4440-9155-E7A8B479FAD6}|GoruntuIsleme\\GoruntuIsleme.csproj|c:\\users\\mozge\\source\\repos\\goruntuisleme\\goruntuisleme\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{401585EB-0DBA-4440-9155-E7A8B479FAD6}|GoruntuIsleme\\GoruntuIsleme.csproj|solutionrelative:goruntuisleme\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mozge\\source\\repos\\GoruntuIsleme\\GoruntuIsleme\\Form1.cs",
+              "RelativeDocumentMoniker": "GoruntuIsleme\\Form1.cs",
+              "ToolTip": "C:\\Users\\mozge\\source\\repos\\GoruntuIsleme\\GoruntuIsleme\\Form1.cs*",
+              "RelativeToolTip": "GoruntuIsleme\\Form1.cs*",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAiwJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T16:11:34.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\mozge\\source\\repos\\GoruntuIsleme\\GoruntuIsleme\\Form1.cs",
+              "RelativeDocumentMoniker": "GoruntuIsleme\\Form1.cs",
+              "ToolTip": "C:\\Users\\mozge\\source\\repos\\GoruntuIsleme\\GoruntuIsleme\\Form1.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "GoruntuIsleme\\Form1.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T16:10:13.823Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

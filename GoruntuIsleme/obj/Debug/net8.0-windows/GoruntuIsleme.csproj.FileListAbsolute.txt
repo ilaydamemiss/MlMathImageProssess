@@ -1,0 +1,16 @@
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.csproj.GenerateResource.cache
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.AssemblyInfoInputs.cache
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.AssemblyInfo.cs
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.csproj.CoreCompileInputs.cache
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.Form1.resources
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\bin\Debug\net8.0-windows\GoruntuIsleme.exe
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\bin\Debug\net8.0-windows\GoruntuIsleme.deps.json
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\bin\Debug\net8.0-windows\GoruntuIsleme.runtimeconfig.json
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\bin\Debug\net8.0-windows\GoruntuIsleme.dll
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\bin\Debug\net8.0-windows\GoruntuIsleme.pdb
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.dll
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\refint\GoruntuIsleme.dll
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.pdb
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\GoruntuIsleme.genruntimeconfig.cache
+C:\Users\mozge\source\repos\GoruntuIsleme\GoruntuIsleme\obj\Debug\net8.0-windows\ref\GoruntuIsleme.dll
